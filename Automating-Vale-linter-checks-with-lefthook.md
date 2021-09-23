@@ -51,9 +51,9 @@ pre-push:
 
 **Unsuccessful git push**
 
-![Unsuccessful git push](https://github.hpe.com/eric-szegedi/vale_linter/blob/master/images/unsuccessful_git_push.png)
+![Unsuccessful git push](https://github.com/hotlanta/vale_linter/blob/main/images/unsuccessful_git_push.png)
 
 **Successful git push**
 
-![Successful git push](https://github.hpe.com/eric-szegedi/vale_linter/blob/master/images/successful_git_push.png)
+![Successful git push](https://github.com/hotlanta/vale_linter/blob/master/images/successful_git_push.png)
 
