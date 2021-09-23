@@ -55,5 +55,5 @@ pre-push:
 
 **Successful git push**
 
-![Successful git push](https://github.com/hotlanta/vale_linter/blob/master/images/successful_git_push.png)
+![Successful git push](https://github.com/hotlanta/vale_linter/blob/main/images/successful_git_push.png)
 
