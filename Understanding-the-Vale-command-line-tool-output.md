@@ -1,6 +1,6 @@
 1. Command line columns in VS Code
 
-   ![probview_var_3](https://github.hpe.com/eric-szegedi/vale_linter/blob/main/images/vscode_open_problemsview_v2.png)
+   ![probview_var_3](https://github.com/hotlanta/vale_linter/blob/main/images/vscode_open_problemsview_v2.png)
 
    **First column**
    The alert level icon, such as error, suggestion, or warning.
